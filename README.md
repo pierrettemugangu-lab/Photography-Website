@@ -29,4 +29,4 @@ You only need a modern web browser (such as Google Chrome, Mozilla Firefox, Micr
 ### 1. Clone or Download the Repository
 If you have Git installed, clone the repository using your terminal:
 ```bash
-git clone https://github.com/pierrettemugangu-lab/Photography-Website/tree/gh-pages#photography-website
+git clone https://github.com/pierrettemugangu-lab/Photography-Website.git
