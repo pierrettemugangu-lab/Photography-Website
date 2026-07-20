@@ -16,7 +16,7 @@ Built with HTML and CSS, the site features:
 * A fully styled, centered, and mobile-friendly vertical contact form for prospective client inquiries.
 
 The project philosophy revolves around *Capturing Moments, Creating Memories*, and translating raw emotion into timeless visual narratives.
-
+Alongside the gallery sits a short photographer's bio, an open design brief for review, and a contact form for print requests
 ---
 
 ## Project Setup Instructions
