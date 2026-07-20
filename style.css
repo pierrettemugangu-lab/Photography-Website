@@ -12,6 +12,9 @@ body {
     align-items:center;
     min-height: 100vh;
 }
+html {
+  scroll-behavior: smooth; 
+}
 header {
     display:flex; 
     color: rgb(13, 13, 13);
@@ -339,9 +342,6 @@ footer p h3{
 
 }
 
-html {
-  scroll-behavior: smooth; 
-}
 .galerie-grille {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
