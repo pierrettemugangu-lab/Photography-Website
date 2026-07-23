@@ -1,2 +1,1 @@
-# Photography-Website
-project
+# Photography-Webssite
